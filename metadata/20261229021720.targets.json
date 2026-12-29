@@ -1,0 +1,30 @@
+{
+	"signatures": [
+		{
+			"keyid": "ef5550b25cfc0967d34395a2ead9b3aeac50fd3fac598dd09e6a0bde930754d9",
+			"sig": "8668aaf7a2292589d6a0bf814211dc740c6c661d47b0fecdc50489c3a00e77e33e4b4d13977964f37b3695cd8f4b5cff4c0e61f4cc1c1e8d370072696fc43909"
+		}
+	],
+	"signed": {
+		"_type": "targets",
+		"expires": "2027-03-29T02:18:42.841564Z",
+		"spec_version": "1.0.31",
+		"targets": {
+			"darwin-universal.tar.gz": {
+				"custom": {
+					"version": "1.2.204",
+					"build": 20261229021720,
+					"schema": 9,
+					"tag": "v1.2.204-b20261229021720",
+					"asset": "MMG-1.2.204.tar.gz",
+					"state_format": "0978c2e3d2d3c22efc42514badd43a54e7fd210342d5ee3ac50915eb32a8a74c"
+				},
+				"hashes": {
+					"sha256": "990b459dfc5f8715b84389bbd29902067aba0e218290ccbff79bf9a26dd63b41"
+				},
+				"length": 138672922
+			}
+		},
+		"version": 20261229021720
+	}
+}
